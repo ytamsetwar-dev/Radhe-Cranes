@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-dark: #121418;
+    --bg-card: #1A1D24;
+    --bg-card-hover: #222630;
+    --safety-yellow: #FFB800;
+    --safety-yellow-glow: rgba(255, 184, 0, 0.35);
+    --safety-yellow-hover: #E5A600;
+  }
+
+  body {
+    background-color: var(--bg-dark);
+    color: #F3F4F6;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0D0E11;
+}
+::-webkit-scrollbar-thumb {
+  background: #2D323E;
+  border-radius: 5px;
+  border: 2px solid #0D0E11;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FFB800;
+}
+
+/* Industrial Hazard Stripe Accent */
+.hazard-stripe {
+  background: repeating-linear-gradient(
+    -45deg,
+    #FFB800,
+    #FFB800 12px,
+    #121418 12px,
+    #121418 24px
+  );
+}
+
+.hazard-stripe-sm {
+  background: repeating-linear-gradient(
+    -45deg,
+    #FFB800,
+    #FFB800 6px,
+    #121418 6px,
+    #121418 12px
+  );
+}
+
+/* Glassmorphism Card Style */
+.glass-panel {
+  background: rgba(26, 29, 36, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-yellow {
+  background: rgba(255, 184, 0, 0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 184, 0, 0.3);
+}
+
+/* Glowing Neon Borders */
+.yellow-glow {
+  box-shadow: 0 0 25px var(--safety-yellow-glow);
+}
+
+.yellow-glow-hover {
+  transition: all 0.3s ease;
+}
+.yellow-glow-hover:hover {
+  box-shadow: 0 0 30px rgba(255, 184, 0, 0.45);
+  border-color: #FFB800;
+}
+
+/* Pulsing Animation */
+@keyframes pulse-slow {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.85; transform: scale(1.04); }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 3s infinite ease-in-out;
+}
