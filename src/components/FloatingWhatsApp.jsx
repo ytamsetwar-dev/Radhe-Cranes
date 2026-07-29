@@ -1,30 +1,84 @@
-import React from 'react';
-import { MessageSquare } from 'lucide-react';
+import React, { useState } from 'react';
+import { MessageSquare, Phone, X, ChevronUp, MapPin } from 'lucide-react';
 
 export default function FloatingWhatsApp() {
-  const whatsappUrl = "https://wa.me/919866273352?text=Hi%20Heavy%20Erection%20Works,%20I%20am%20looking%20for%20a%20crane%20rental%20quote.";
+  const [open, setOpen] = useState(false);
+
+  const phoneNumbers = [
+    { number: '932110139', display: '+91 93211 0139', label: 'Dispatch Line 1' },
+    { number: '9619444055', display: '+91 96194 44055', label: 'Line 2 (WhatsApp)' },
+    { number: '9920086069', display: '+91 99200 86069', label: 'Dispatch Line 3' },
+  ];
 
   return (
-    <div className="fixed bottom-6 right-6 z-50 group">
-      {/* Tooltip on Hover */}
-      <div className="absolute bottom-full right-0 mb-3 hidden group-hover:block bg-[#1A1D24] text-white text-xs font-semibold py-2 px-3.5 rounded-xl border border-gray-800 shadow-2xl whitespace-nowrap animate-fadeIn">
-        <span className="text-[#FFB800]">Instant Quote?</span> Chat on WhatsApp
-        <div className="absolute top-full right-4 -mt-1 border-4 border-transparent border-t-[#1A1D24]"></div>
+    <div className="fixed bottom-6 left-6 z-50">
+      
+      {/* Quick Menu Popover */}
+      {open && (
+        <div className="mb-3 bg-[#1A1D24] text-white p-4 rounded-2xl border border-[#FFB800]/50 shadow-2xl space-y-3 w-72 animate-fadeIn yellow-glow">
+          <div className="flex items-center justify-between border-b border-gray-800 pb-2">
+            <div>
+              <span className="text-xs font-black text-[#FFB800] uppercase tracking-wider block">
+                RADHE CRANES NAGPUR
+              </span>
+              <span className="text-[10px] text-gray-400 font-medium">Instant Call & WhatsApp Dispatch</span>
+            </div>
+            <button
+              onClick={() => setOpen(false)}
+              className="text-gray-400 hover:text-white p-1"
+            >
+              <X className="w-4 h-4" />
+            </button>
+          </div>
+
+          {/* Phone Buttons */}
+          <div className="space-y-2">
+            {phoneNumbers.map((item, idx) => (
+              <a
+                key={idx}
+                href={`tel:+91${item.number}`}
+                className="flex items-center justify-between bg-[#121418] hover:bg-[#252A36] p-2.5 rounded-xl border border-gray-800 text-xs font-bold transition-colors group"
+              >
+                <div className="flex items-center gap-2">
+                  <Phone className="w-3.5 h-3.5 text-[#FFB800]" />
+                  <span>{item.display}</span>
+                </div>
+                <span className="text-[10px] text-gray-400 font-normal">{item.label}</span>
+              </a>
+            ))}
+          </div>
+
+          {/* WhatsApp Direct Action */}
+          <a
+            href="https://wa.me/919619444055?text=Hi%20Radhe%20Cranes%20Nagpur,%20I%20need%20a%20crane%20rental%20quote."
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold py-3 rounded-xl text-xs uppercase tracking-wider transition-colors shadow-md"
+          >
+            <MessageSquare className="w-4 h-4 fill-current" />
+            <span>Chat on WhatsApp</span>
+          </a>
+
+          <div className="text-[10px] text-gray-400 text-center flex items-center justify-center gap-1">
+            <MapPin className="w-3 h-3 text-[#FFB800]" />
+            <span>Serving Nagpur & MIDC Butibori</span>
+          </div>
+        </div>
+      )}
+
+      {/* Main Floating Trigger Button */}
+      <div className="relative group">
+        <div className="absolute inset-0 rounded-full bg-emerald-500 animate-ping opacity-25 pointer-events-none"></div>
+
+        <button
+          onClick={() => setOpen(!open)}
+          aria-label="Contact Radhe Cranes Dispatch"
+          className="w-14 h-14 bg-emerald-500 hover:bg-emerald-400 text-white rounded-full flex items-center justify-center shadow-2xl transition-all transform hover:scale-110 relative z-10 border-2 border-white/20"
+        >
+          {open ? <X className="w-6 h-6" /> : <MessageSquare className="w-7 h-7 fill-current" />}
+        </button>
       </div>
 
-      {/* Pulsing Ripple Background Effect */}
-      <div className="absolute inset-0 rounded-full bg-emerald-500 animate-ping opacity-30 pointer-events-none"></div>
-
-      {/* Floating Button */}
-      <a
-        href={whatsappUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Chat with Heavy Erection Works on WhatsApp"
-        className="w-14 h-14 bg-emerald-500 hover:bg-emerald-400 text-white rounded-full flex items-center justify-center shadow-2xl transition-all transform hover:scale-110 relative z-10 border-2 border-white/20"
-      >
-        <MessageSquare className="w-7 h-7 fill-current" />
-      </a>
     </div>
   );
 }

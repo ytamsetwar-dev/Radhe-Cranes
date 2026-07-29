@@ -6,38 +6,38 @@ export default function ServicesSection() {
     {
       icon: Layers,
       title: 'Heavy Crane Rental Services',
-      description: 'Short-term and long-term rental of 20T to 250T+ hydraulic telescopic mobile cranes and lattice boom crawler cranes with certified operators.',
-      bullets: ['Flexible Hourly & Monthly Rates', 'Rapid Mobilization in Hyderabad', 'TPI Certified Machinery'],
+      description: 'Short-term and long-term rental of 10T to 500T+ hydraulic telescopic mobile cranes and lattice boom crawler cranes with certified operators in Nagpur.',
+      bullets: ['Flexible Daily, Weekly & Monthly Rates', '1-Hour Rapid Mobilization in Nagpur & MIDC', 'TPI Certified Machinery & Riggers'],
     },
     {
       icon: Anchor,
       title: 'Industrial Structural Steel Erection',
       description: 'Precision alignment, positioning, and erection of steel factory frames, warehouse trusses, pipe racks, and heavy industrial sheds.',
-      bullets: ['High-Altitude Precision Alignment', 'On-Site Welding & Bolting Support', 'Zero-Damage Handling'],
+      bullets: ['High-Altitude Precision Alignment', 'On-Site Heavy Lift Rigging Support', 'Zero-Damage Load Handling'],
     },
     {
       icon: Cpu,
       title: 'Factory Machinery Relocation & Shift',
-      description: 'Specialized indoor and outdoor placement of heavy CNC machines, injection molding units, industrial boilers, and press machines.',
-      bullets: ['Heavy Duty Jacking & Skidding', 'Sub-Millimeter Leveling', 'Confined Space Engineering'],
+      description: 'Specialized indoor and outdoor placement of heavy CNC machines, press units, industrial boilers, and heavy plant equipment in MIDC Butibori & Hingna.',
+      bullets: ['Heavy Duty Jacking & Skidding Systems', 'Sub-Millimeter Precision Positioning', 'Confined Space Engineering'],
     },
     {
       icon: ShieldCheck,
-      title: 'Windmill & Turbine Assembly',
-      description: 'Tandem lifting and high-reach erection of wind turbine nacelles, tower sections, and heavy electrical generator transformers.',
-      bullets: ['Heavy Tandem Lifts', 'High Wind Monitoring', 'Turnkey Rigging Solutions'],
+      title: 'Windmill & Power Plant Assembly',
+      description: 'Tandem lifting and high-reach erection of wind turbine nacelles, tower sections, heavy electrical generator transformers, and boilers.',
+      bullets: ['Heavy Tandem Lift Management', 'High Wind & Elevation Safety Checks', 'Turnkey Rigging Solutions'],
     },
     {
       icon: Wrench,
-      title: 'Bridge & Metro Girder Launching',
-      description: 'Heavy highway overpass girder placement, flyover section erections, and elevated metro rail beam positionings.',
-      bullets: ['Nighttime Site Operations', 'Traffic Diversion Logistics', 'Multi-Crane Coordination'],
+      title: 'Bridge & Highway Girder Launching',
+      description: 'Heavy highway overpass girder placement, flyover section erections, and elevated Nagpur metro rail beam positionings.',
+      bullets: ['Nighttime Operations Capability', 'Traffic Diversion & Site Logistics', 'Multi-Crane Tandem Coordination'],
     },
     {
       icon: Layers,
-      title: 'Plant Maintenance & Shutdown Support',
-      description: 'Rapid turnaround lifting support during scheduled industrial plant shutdowns, catalyst replacements, and chimney column overhauls.',
-      bullets: ['24/7 Continuous Crew Availability', 'Strict Safety RAMS Compliance', 'On-Site Technical Supervisor'],
+      title: 'Refinery & Plant Maintenance Shutdowns',
+      description: 'Rapid turnaround lifting support during scheduled industrial plant shutdowns, chemical column overhauls, and heavy tank positioning.',
+      bullets: ['24/7 Continuous Crew Availability', 'Strict Safety RAMS Compliance', 'On-Site Technical Rigging Supervisor'],
     },
   ];
 
@@ -47,15 +47,15 @@ export default function ServicesSection() {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1A1D24] border border-[#FFB800]/40 text-xs font-semibold text-[#FFB800] uppercase tracking-wider">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1A1D24] border border-[#FFB800]/40 text-xs font-bold text-[#FFB800] uppercase tracking-wider">
             <Wrench className="w-4 h-4" />
-            <span>Turnkey Erection Services</span>
+            <span>Radhe Cranes Core Capabilities</span>
           </div>
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white uppercase font-['Teko'] tracking-tight">
             OUR CORE <span className="text-[#FFB800]">SPECIALIZATIONS</span>
           </h2>
           <p className="text-gray-400 text-sm sm:text-base leading-relaxed">
-            Delivering safe, efficient, and heavy engineering lifting solutions for industrial projects across Secunderabad, Hyderabad, and Telangana state.
+            Delivering safe, efficient, and heavy engineering lifting solutions for industrial projects across Nagpur, MIDC Butibori, Hingna, and Maharashtra.
           </p>
         </div>
 
@@ -106,7 +106,7 @@ export default function ServicesSection() {
                     href="#contact"
                     className="inline-flex items-center gap-1.5 text-xs font-bold text-[#FFB800] hover:text-white uppercase tracking-wider transition-colors"
                   >
-                    <span>Inquire About This Service</span>
+                    <span>Inquire For Nagpur Site</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </a>
                 </div>

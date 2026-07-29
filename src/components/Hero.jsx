@@ -1,33 +1,33 @@
 import React from 'react';
-import { ShieldCheck, Truck, ArrowRight, Phone, Calculator, CheckCircle2, Award } from 'lucide-react';
+import { ShieldCheck, Truck, ArrowRight, Phone, Calculator, CheckCircle2, Award, MapPin } from 'lucide-react';
 
 export default function Hero() {
   const stats = [
-    { label: 'Max Lifting Capacity', value: '250T+', unit: 'Tons' },
-    { label: 'Experience in Region', value: '15+', unit: 'Years' },
-    { label: 'Completed Erection Projects', value: '500+', unit: 'Sites' },
-    { label: 'Safety Compliance', value: '100%', unit: 'Zero Accident' },
+    { label: 'Max Heavy Lift Tonnage', value: '500T+', unit: 'Tons Capacity' },
+    { label: 'Nagpur & MH Experience', value: '18+', unit: 'Years Industry Proven' },
+    { label: 'Erection Projects Completed', value: '750+', unit: 'Sites Delivered' },
+    { label: 'Safety Compliance Track', value: '100%', unit: 'Zero Incident Record' },
   ];
 
   return (
-    <section id="home" className="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden min-h-[90vh] flex items-center">
-      {/* Background Image & Overlays */}
+    <section id="home" className="relative pt-36 pb-20 md:pt-44 md:pb-28 overflow-hidden min-h-[92vh] flex items-center">
+      
+      {/* Dynamic Background Image & Overlays */}
       <div className="absolute inset-0 z-0">
         <img
           src="/images/hero_crane.png"
-          alt="Heavy Crane Rental and Steel Erection"
-          className="w-full h-full object-cover object-center scale-105 filter brightness-75 contrast-110 transform transition-transform duration-1000"
+          alt="Radhe Cranes Heavy Lifting and Erection Services Nagpur"
+          className="w-full h-full object-cover object-center scale-105 filter brightness-65 contrast-125 transform transition-transform duration-1000"
           onError={(e) => {
-            // Fallback gradient if image loads slowly
             e.target.style.display = 'none';
           }}
         />
         {/* Dark Industrial Gradients */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#121418] via-[#121418]/90 to-[#121418]/60"></div>
-        <div className="absolute inset-0 bg-gradient-to-t from-[#121418] via-transparent to-[#121418]/70"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-[#121418] via-[#121418]/92 to-[#121418]/65"></div>
+        <div className="absolute inset-0 bg-gradient-to-t from-[#121418] via-transparent to-[#121418]/80"></div>
         
         {/* Hazard Grid Pattern Overlay */}
-        <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#FFB800_1px,transparent_1px)] [background-size:24px_24px]"></div>
+        <div className="absolute inset-0 opacity-15 bg-[radial-gradient(#FFB800_1px,transparent_1px)] [background-size:24px_24px]"></div>
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
@@ -37,45 +37,48 @@ export default function Hero() {
           <div className="lg:col-span-8 space-y-6">
             
             {/* Safety & Location Badge */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1A1D24]/90 border border-[#FFB800]/40 text-xs sm:text-sm text-gray-200 backdrop-blur-md shadow-lg">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#1A1D24]/90 border border-[#FFB800]/50 text-xs sm:text-sm text-gray-200 backdrop-blur-md shadow-xl">
               <span className="w-2.5 h-2.5 rounded-full bg-[#FFB800] animate-ping"></span>
               <ShieldCheck className="w-4 h-4 text-[#FFB800]" />
-              <span className="font-semibold text-white">Certified Heavy Lifting & Crane Rental Specialist</span>
+              <span className="font-bold text-white uppercase tracking-wider">RADHE CRANES NAGPUR</span>
               <span className="text-gray-500">|</span>
-              <span className="text-[#FFB800] font-medium">Secunderabad & Hyderabad</span>
+              <span className="text-[#FFB800] font-semibold flex items-center gap-1">
+                <MapPin className="w-3.5 h-3.5 inline" />
+                Nagpur, MIDC Butibori & Hingna
+              </span>
             </div>
 
             {/* Main Headline */}
             <div className="space-y-2">
               <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight uppercase font-['Teko'] leading-[0.95]">
-                UNMATCHED POWER. <br />
+                HEAVY CRANE RENTALS & <br />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FFB800] via-[#FFD054] to-amber-500">
-                  PRECISION HEAVY LIFTING
+                  STRUCTURAL ERECTION
                 </span> <br />
-                & CRANE RENTALS.
+                IN NAGPUR.
               </h1>
-              <p className="text-base sm:text-xl text-gray-300 max-w-2xl font-light leading-relaxed pt-2">
-                Heavy Erection Works provides heavy telescopic hydraulic cranes (20T to 250T+), lattice boom crawler cranes, and professional rigging teams for industrial plants, infrastructure projects, and factory erection across Telangana.
+              <p className="text-base sm:text-xl text-gray-300 max-w-2xl font-normal leading-relaxed pt-2">
+                <strong className="text-[#FFB800]">Radhe Cranes</strong> provides heavy hydraulic telescopic cranes (10T to 250T+), lattice boom crawler cranes (50T to 500T), and certified rigger crews for factory erection, power plants, refineries, and infrastructure projects across Nagpur and Central India.
               </p>
             </div>
 
-            {/* Bullet Points */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 max-w-xl text-xs sm:text-sm text-gray-300">
+            {/* Key Bullet Points */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 max-w-xl text-xs sm:text-sm text-gray-200">
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-[#FFB800] shrink-0" />
-                <span>20 Ton to 250+ Ton Telescopic Cranes</span>
+                <span>10 Ton to 500+ Ton Hydraulic & Crawler Fleet</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-[#FFB800] shrink-0" />
-                <span>24/7 Emergency Mobilization</span>
+                <span>24/7 Rapid Emergency Dispatch in Nagpur</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-[#FFB800] shrink-0" />
-                <span>Third-Party Inspection (TPI) Certified</span>
+                <span>TPI Certified Cranes & Tested Rigging Gear</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-[#FFB800] shrink-0" />
-                <span>Govt-Licensed Expert Operators</span>
+                <span>Govt-Licensed Expert Heavy Crane Operators</span>
               </div>
             </div>
 
@@ -83,37 +86,56 @@ export default function Hero() {
             <div className="flex flex-wrap items-center gap-4 pt-4">
               <a
                 href="#fleet"
-                className="flex items-center gap-2 bg-[#FFB800] hover:bg-[#E5A600] text-black font-extrabold px-7 py-4 rounded-xl text-base transition-all transform hover:-translate-y-1 shadow-xl shadow-[#FFB800]/25 group"
+                className="flex items-center gap-2 bg-[#FFB800] hover:bg-[#E5A600] text-black font-extrabold px-7 py-4 rounded-xl text-sm uppercase tracking-wider transition-all transform hover:-translate-y-1 shadow-xl shadow-[#FFB800]/25 group"
               >
                 <Truck className="w-5 h-5 fill-current" />
-                <span>EXPLORE FLEET</span>
+                <span>EXPLORE RADHE FLEET</span>
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </a>
 
               <a
                 href="#calculator"
-                className="flex items-center gap-2 bg-[#1A1D24] hover:bg-[#252A36] text-white border border-gray-700 hover:border-[#FFB800] font-bold px-7 py-4 rounded-xl text-base transition-all transform hover:-translate-y-1 backdrop-blur-md shadow-lg"
+                className="flex items-center gap-2 bg-[#1A1D24] hover:bg-[#252A36] text-white border border-gray-700 hover:border-[#FFB800] font-bold px-7 py-4 rounded-xl text-sm uppercase tracking-wider transition-all transform hover:-translate-y-1 backdrop-blur-md shadow-lg"
               >
                 <Calculator className="w-5 h-5 text-[#FFB800]" />
-                <span>GET INSTANT QUOTE</span>
+                <span>CALCULATE LOAD QUOTE</span>
               </a>
             </div>
 
-            {/* Call Direct Box */}
-            <div className="pt-4 flex items-center gap-4 text-xs sm:text-sm text-gray-400">
-              <span className="font-semibold text-gray-300">Need Immediate Booking?</span>
-              <a 
-                href="tel:+919866273352" 
-                className="flex items-center gap-1.5 text-[#FFB800] hover:underline font-bold text-base"
-              >
-                <Phone className="w-4 h-4 fill-current" />
-                +91 9866273352
-              </a>
+            {/* Direct Call Numbers Bar */}
+            <div className="pt-4 p-4 rounded-2xl bg-[#1A1D24]/80 border border-gray-800/80 max-w-2xl space-y-2 backdrop-blur-md">
+              <div className="text-xs font-bold text-gray-300 uppercase tracking-wider flex items-center justify-between">
+                <span>Direct Contact Hotlines (Click to Call):</span>
+                <span className="text-[#FFB800] font-semibold text-[11px]">Nagpur Hub 24/7</span>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+                <a 
+                  href="tel:+91932110139" 
+                  className="flex items-center justify-center gap-1.5 bg-[#121418] hover:bg-[#252A36] border border-[#FFB800]/40 text-[#FFB800] p-2.5 rounded-xl font-bold transition-all"
+                >
+                  <Phone className="w-3.5 h-3.5 fill-current" />
+                  <span>93211 0139</span>
+                </a>
+                <a 
+                  href="tel:+919619444055" 
+                  className="flex items-center justify-center gap-1.5 bg-[#FFB800] hover:bg-[#E5A600] text-black p-2.5 rounded-xl font-extrabold transition-all shadow-md"
+                >
+                  <Phone className="w-3.5 h-3.5 fill-current" />
+                  <span>96194 44055</span>
+                </a>
+                <a 
+                  href="tel:+919920086069" 
+                  className="flex items-center justify-center gap-1.5 bg-[#121418] hover:bg-[#252A36] border border-gray-700 text-white p-2.5 rounded-xl font-bold transition-all"
+                >
+                  <Phone className="w-3.5 h-3.5 text-[#FFB800]" />
+                  <span>99200 86069</span>
+                </a>
+              </div>
             </div>
 
           </div>
 
-          {/* Right Column: Key Feature Card Accent */}
+          {/* Right Column: Key Feature Card */}
           <div className="lg:col-span-4 hidden lg:block">
             <div className="glass-panel p-6 rounded-2xl border border-gray-800 space-y-6 relative overflow-hidden yellow-glow">
               <div className="absolute top-0 right-0 w-24 h-24 bg-[#FFB800]/10 rounded-full blur-2xl pointer-events-none"></div>
@@ -122,56 +144,56 @@ export default function Hero() {
               <div className="space-y-1">
                 <div className="flex items-center gap-2 text-[#FFB800] text-xs font-bold uppercase tracking-wider">
                   <Award className="w-4 h-4" />
-                  <span>Heavy Lift Guarantee</span>
+                  <span>Nagpur Heavy Lifting Leader</span>
                 </div>
                 <h3 className="text-2xl font-black text-white uppercase font-['Teko']">
-                  Secunderabad & Hyderabad Hub
+                  RADHE CRANES DISPATCH
                 </h3>
               </div>
 
-              <p className="text-xs text-gray-400 leading-relaxed">
-                We specialize in complex, high-risk industrial lifts with precision positioning, customized rigging design, and complete site safety management.
+              <p className="text-xs text-gray-300 leading-relaxed">
+                Specialized in heavy plant erection, high-altitude structural lifts, transformer placement, and girder launching across Nagpur industrial zones.
               </p>
 
               <div className="space-y-3 pt-2">
-                <div className="p-3 rounded-lg bg-[#121418] border border-gray-800 flex items-center justify-between text-xs">
-                  <span className="text-gray-400">Standard Turnaround:</span>
-                  <span className="text-[#FFB800] font-bold">Under 2 Hours</span>
+                <div className="p-3 rounded-xl bg-[#121418] border border-gray-800 flex items-center justify-between text-xs">
+                  <span className="text-gray-400">Response Speed:</span>
+                  <span className="text-[#FFB800] font-bold">Within 1 Hour</span>
                 </div>
-                <div className="p-3 rounded-lg bg-[#121418] border border-gray-800 flex items-center justify-between text-xs">
-                  <span className="text-gray-400">Boom Reach:</span>
-                  <span className="text-white font-bold">Up to 80+ Meters</span>
+                <div className="p-3 rounded-xl bg-[#121418] border border-gray-800 flex items-center justify-between text-xs">
+                  <span className="text-gray-400">Max Boom Height:</span>
+                  <span className="text-white font-bold">Up to 110+ Meters</span>
                 </div>
-                <div className="p-3 rounded-lg bg-[#121418] border border-gray-800 flex items-center justify-between text-xs">
-                  <span className="text-gray-400">Support Region:</span>
-                  <span className="text-white font-bold">Entire Telangana</span>
+                <div className="p-3 rounded-xl bg-[#121418] border border-gray-800 flex items-center justify-between text-xs">
+                  <span className="text-gray-400">Primary Hub:</span>
+                  <span className="text-white font-bold">Nagpur & MIDC Butibori</span>
                 </div>
               </div>
 
               <a
-                href="https://wa.me/919866273352?text=Hi%20Heavy%20Erection%20Works,%20I%20am%20looking%20for%20a%20crane%20rental%20quote."
+                href="https://wa.me/919619444055?text=Hi%20Radhe%20Cranes%20Nagpur,%20I%20need%20a%20crane%20rental%20and%20heavy%20erection%20quote."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 rounded-lg text-xs uppercase tracking-wider transition-colors shadow-md"
+                className="w-full flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 rounded-xl text-xs uppercase tracking-wider transition-colors shadow-lg"
               >
-                Instant WhatsApp Inquiry
+                Instant WhatsApp Quote
               </a>
             </div>
           </div>
 
         </div>
 
-        {/* Ticker Bar / Stats Bar */}
+        {/* Stats Grid */}
         <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4">
           {stats.map((stat, idx) => (
             <div 
               key={idx}
-              className="bg-[#1A1D24]/80 backdrop-blur-md p-5 rounded-xl border border-gray-800/80 hover:border-[#FFB800]/50 transition-all text-center group"
+              className="bg-[#1A1D24]/80 backdrop-blur-md p-5 rounded-xl border border-gray-800/80 hover:border-[#FFB800]/60 transition-all text-center group"
             >
               <div className="text-3xl sm:text-4xl font-extrabold text-[#FFB800] font-['Teko'] tracking-wide group-hover:scale-105 transition-transform">
                 {stat.value}
               </div>
-              <div className="text-xs font-semibold text-gray-200 uppercase tracking-wider">
+              <div className="text-xs font-bold text-gray-200 uppercase tracking-wider">
                 {stat.label}
               </div>
               <div className="text-[10px] text-gray-400 font-medium">
