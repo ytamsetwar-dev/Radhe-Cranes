@@ -28,14 +28,14 @@ export default function ContactSection() {
   };
 
   const handleDirectWhatsApp = () => {
-    const text = `Hi Radhe Cranes Nagpur, I am submitting an inquiry via your website:
+    const text = `Hi Charanjit Transport Company Delhi, I am submitting an inquiry via your website:
 - Name: ${formData.name || 'Client'}
 - Phone: ${formData.phone || 'Not specified'}
 - Equipment Needed: ${formData.equipmentNeeded}
-- Site Location: ${formData.location || 'Nagpur / MIDC'}
+- Site Location: ${formData.location || 'Delhi / MIDC'}
 - Details: ${formData.message || 'Looking for crane rental and heavy erection service rates.'}`;
 
-    window.open(`https://wa.me/919619444055?text=${encodeURIComponent(text)}`, '_blank');
+    window.open(`https://wa.me/919811166942?text=${encodeURIComponent(text)}`, '_blank');
   };
 
   return (
@@ -46,13 +46,13 @@ export default function ContactSection() {
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1A1D24] border border-[#FFB800]/40 text-xs font-bold text-[#FFB800] uppercase tracking-wider">
             <Phone className="w-4 h-4" />
-            <span>24/7 Nagpur Dispatch Hotlines</span>
+            <span>24/7 Delhi Dispatch Hotlines</span>
           </div>
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white uppercase font-['Teko'] tracking-tight">
-            CONTACT <span className="text-[#FFB800]">RADHE CRANES NAGPUR</span>
+            CONTACT <span className="text-[#FFB800]">CHARANJIT TRANSPORT COMPANY DELHI</span>
           </h2>
           <p className="text-gray-400 text-sm sm:text-base leading-relaxed">
-            Need an immediate crane rental or heavy structural erection quote in Nagpur, MIDC Butibori, Hingna, or anywhere in Maharashtra? Connect directly with our dispatch managers below.
+            Need an immediate crane rental or heavy structural erection quote in Delhi, MIDC Butibori, Hingna, or anywhere in Delhi? Connect directly with our dispatch managers below.
           </p>
         </div>
 
@@ -65,7 +65,7 @@ export default function ContactSection() {
               
               <div className="space-y-1 border-b border-gray-800 pb-4">
                 <span className="text-xs font-bold text-[#FFB800] uppercase tracking-wider">
-                  Radhe Cranes Dispatch Headquarters
+                  Charanjit Transport Company Dispatch Headquarters
                 </span>
                 <h3 className="text-3xl font-extrabold text-white uppercase font-['Teko']">
                   DIRECT CONTACT NUMBERS
@@ -82,7 +82,7 @@ export default function ContactSection() {
                       Dispatch Hotline 1:
                     </div>
                     <a
-                      href="tel:+91932110139"
+                      href="tel:+919811166942"
                       className="flex items-center gap-2 text-xl font-extrabold text-[#FFB800] hover:underline mt-0.5"
                     >
                       <Phone className="w-4 h-4 fill-current" />
@@ -90,7 +90,7 @@ export default function ContactSection() {
                     </a>
                   </div>
                   <button
-                    onClick={() => copyToClipboard('932110139', 'num1')}
+                    onClick={() => copyToClipboard('9811166942', 'num1')}
                     className="p-2 rounded-lg bg-[#1A1D24] text-gray-400 hover:text-white border border-gray-800 text-xs flex items-center gap-1"
                     title="Copy number"
                   >
@@ -105,7 +105,7 @@ export default function ContactSection() {
                       <span>Dispatch Hotline 2 (Primary WhatsApp):</span>
                     </div>
                     <a
-                      href="tel:+919619444055"
+                      href="tel:+919811166942"
                       className="flex items-center gap-2 text-xl font-extrabold text-white hover:text-[#FFB800] transition-colors mt-0.5"
                     >
                       <Phone className="w-4 h-4 fill-current text-[#FFB800]" />
@@ -113,7 +113,7 @@ export default function ContactSection() {
                     </a>
                   </div>
                   <button
-                    onClick={() => copyToClipboard('9619444055', 'num2')}
+                    onClick={() => copyToClipboard('9811166942', 'num2')}
                     className="p-2 rounded-lg bg-[#1A1D24] text-gray-400 hover:text-white border border-gray-800 text-xs flex items-center gap-1"
                     title="Copy number"
                   >
@@ -128,7 +128,7 @@ export default function ContactSection() {
                       Dispatch Hotline 3:
                     </div>
                     <a
-                      href="tel:+919920086069"
+                      href="tel:+919953405537"
                       className="flex items-center gap-2 text-xl font-extrabold text-gray-200 hover:text-[#FFB800] transition-colors mt-0.5"
                     >
                       <Phone className="w-4 h-4 text-[#FFB800]" />
@@ -136,7 +136,7 @@ export default function ContactSection() {
                     </a>
                   </div>
                   <button
-                    onClick={() => copyToClipboard('9920086069', 'num3')}
+                    onClick={() => copyToClipboard('9953405537', 'num3')}
                     className="p-2 rounded-lg bg-[#1A1D24] text-gray-400 hover:text-white border border-gray-800 text-xs flex items-center gap-1"
                     title="Copy number"
                   >
@@ -148,10 +148,10 @@ export default function ContactSection() {
                 <div className="p-4 rounded-xl bg-[#121418] border border-gray-800 space-y-1">
                   <div className="text-[11px] font-bold text-gray-400 uppercase tracking-wider flex items-center gap-1.5">
                     <MapPin className="w-4 h-4 text-[#FFB800]" />
-                    <span>Nagpur Central Yard & Offices:</span>
+                    <span>Delhi Central Yard & Offices:</span>
                   </div>
                   <p className="text-xs font-semibold text-gray-200">
-                    Radhe Cranes Yard, MIDC Butibori & Hingna Industrial Estate, Nagpur, Maharashtra - 440016.
+                    Charanjit Transport Company Yard, Delhi.
                   </p>
                 </div>
 
@@ -161,13 +161,13 @@ export default function ContactSection() {
               <div className="p-4 rounded-xl bg-amber-950/20 border border-amber-900/40 text-xs text-gray-300 flex items-center gap-3">
                 <Clock className="w-6 h-6 text-[#FFB800] shrink-0" />
                 <span>
-                  <strong>Rapid Nagpur Dispatch:</strong> Crane deployment team reaches MIDC Butibori & Hingna within 1 hour of booking.
+                  <strong>Rapid Delhi Dispatch:</strong> Crane deployment team reaches Delhi within 1 hour of booking.
                 </span>
               </div>
 
               {/* Quick WhatsApp Action Button */}
               <a
-                href="https://wa.me/919619444055?text=Hi%20Radhe%20Cranes%20Nagpur,%20I%20need%20a%20crane%20rental%20quote."
+                href="https://wa.me/919811166942?text=Hi%20Charanjit%20Cranes%20Delhi,%20I%20need%20a%20crane%20rental%20quote."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold py-4 rounded-xl text-xs uppercase tracking-wider transition-all shadow-lg shadow-emerald-950/50"
@@ -187,10 +187,10 @@ export default function ContactSection() {
 
             <div className="space-y-1 mb-6">
               <span className="text-xs font-bold text-[#FFB800] uppercase tracking-wider">
-                Radhe Cranes Rental & Erection Booking
+                Charanjit Transport Company Rental & Erection Booking
               </span>
               <h3 className="text-3xl font-extrabold text-white uppercase font-['Teko']">
-                SEND AN INQUIRY FOR NAGPUR SITE
+                SEND AN INQUIRY FOR DELHI SITE
               </h3>
             </div>
 
@@ -200,10 +200,10 @@ export default function ContactSection() {
                   <CheckCircle2 className="w-10 h-10" />
                 </div>
                 <h4 className="text-2xl font-black text-white font-['Teko'] uppercase">
-                  INQUIRY RECEIVED BY RADHE CRANES!
+                  INQUIRY RECEIVED BY CHARANJIT TRANSPORT COMPANY!
                 </h4>
                 <p className="text-xs text-gray-300 max-w-md mx-auto">
-                  Thank you! Our Nagpur dispatch team is reviewing your requirements and will call you back at <strong className="text-[#FFB800]">{formData.phone || 'your phone number'}</strong> immediately.
+                  Thank you! Our Delhi dispatch team is reviewing your requirements and will call you back at <strong className="text-[#FFB800]">{formData.phone || 'your phone number'}</strong> immediately.
                 </p>
                 <button
                   onClick={handleDirectWhatsApp}
@@ -266,12 +266,12 @@ export default function ContactSection() {
 
                   <div className="space-y-1.5">
                     <label className="block text-xs font-bold text-gray-300 uppercase">
-                      Site Location in Nagpur / Region *
+                      Site Location in Delhi / Region *
                     </label>
                     <input
                       type="text"
                       required
-                      placeholder="e.g. MIDC Butibori, Nagpur"
+                      placeholder="e.g. MIDC Butibori, Delhi"
                       value={formData.location}
                       onChange={(e) => setFormData({ ...formData, location: e.target.value })}
                       className="w-full bg-[#121418] text-white border border-gray-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#FFB800] transition-colors"

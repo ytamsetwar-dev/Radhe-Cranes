@@ -85,13 +85,13 @@ export default function CraneHookScrollAnimation() {
             </motion.g>
           </g>
 
-          {/* Radhe Cranes Yellow Hazard Stripe Accent */}
+          {/* Charanjit Transport Company Yellow Hazard Stripe Accent */}
           <rect x="0" y="40" width="140" height="6" fill="#FFB800" />
         </svg>
 
-        {/* Small Radhe Cranes Tag */}
+        {/* Small Charanjit Transport Company Tag */}
         <div className="absolute top-2 right-2 bg-black/90 text-[#FFB800] text-[9px] font-black tracking-widest px-2 py-0.5 rounded border border-[#FFB800]/40 uppercase shadow">
-          RADHE HOIST
+          CHARANJIT HOIST
         </div>
       </div>
 
@@ -173,7 +173,7 @@ export default function CraneHookScrollAnimation() {
         </div>
       </motion.div>
 
-      {/* RADHE CRANES SCROLL HUD DASHBOARD WIDGET (Bottom Right) */}
+      {/* CHARANJIT TRANSPORT COMPANY SCROLL HUD DASHBOARD WIDGET (Bottom Right) */}
       <div className="absolute bottom-6 right-0 pointer-events-auto">
         {hudOpen ? (
           <div className="bg-[#0D0E11]/95 backdrop-blur-xl border border-[#FFB800]/60 p-3 rounded-2xl shadow-2xl text-white w-48 space-y-2 text-xs font-sans animate-fadeIn">
@@ -181,7 +181,7 @@ export default function CraneHookScrollAnimation() {
             <div className="flex items-center justify-between border-b border-gray-800 pb-1.5">
               <div className="flex items-center gap-1.5 font-bold text-[#FFB800] text-[11px] uppercase tracking-wider">
                 <Gauge className="w-3.5 h-3.5" />
-                <span>Radhe Crane HUD</span>
+                <span>Charanjit Transport Company HUD</span>
               </div>
               <button 
                 onClick={() => setHudOpen(false)}
@@ -219,7 +219,7 @@ export default function CraneHookScrollAnimation() {
             </div>
 
             <p className="text-[9px] text-gray-400 text-center italic">
-              Scroll page to operate Radhe Crane hook
+              Scroll page to operate Charanjit Transport Company hook
             </p>
           </div>
         ) : (

@@ -5,9 +5,9 @@ export default function FloatingWhatsApp() {
   const [open, setOpen] = useState(false);
 
   const phoneNumbers = [
-    { number: '932110139', display: '+91 93211 0139', label: 'Dispatch Line 1' },
-    { number: '9619444055', display: '+91 96194 44055', label: 'Line 2 (WhatsApp)' },
-    { number: '9920086069', display: '+91 99200 86069', label: 'Dispatch Line 3' },
+    { number: '9811166942', display: '+91 93211 0139', label: 'Dispatch Line 1' },
+    { number: '9811166942', display: '+91 96194 44055', label: 'Line 2 (WhatsApp)' },
+    { number: '9953405537', display: '+91 99200 86069', label: 'Dispatch Line 3' },
   ];
 
   return (
@@ -19,7 +19,7 @@ export default function FloatingWhatsApp() {
           <div className="flex items-center justify-between border-b border-gray-800 pb-2">
             <div>
               <span className="text-xs font-black text-[#FFB800] uppercase tracking-wider block">
-                RADHE CRANES NAGPUR
+                CHARANJIT TRANSPORT COMPANY DELHI
               </span>
               <span className="text-[10px] text-gray-400 font-medium">Instant Call & WhatsApp Dispatch</span>
             </div>
@@ -50,7 +50,7 @@ export default function FloatingWhatsApp() {
 
           {/* WhatsApp Direct Action */}
           <a
-            href="https://wa.me/919619444055?text=Hi%20Radhe%20Cranes%20Nagpur,%20I%20need%20a%20crane%20rental%20quote."
+            href="https://wa.me/919811166942?text=Hi%20Charanjit%20Cranes%20Delhi,%20I%20need%20a%20crane%20rental%20quote."
             target="_blank"
             rel="noopener noreferrer"
             className="w-full flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold py-3 rounded-xl text-xs uppercase tracking-wider transition-colors shadow-md"
@@ -61,7 +61,7 @@ export default function FloatingWhatsApp() {
 
           <div className="text-[10px] text-gray-400 text-center flex items-center justify-center gap-1">
             <MapPin className="w-3 h-3 text-[#FFB800]" />
-            <span>Serving Nagpur & MIDC Butibori</span>
+            <span>Serving Delhi & MIDC Butibori</span>
           </div>
         </div>
       )}
@@ -72,7 +72,7 @@ export default function FloatingWhatsApp() {
 
         <button
           onClick={() => setOpen(!open)}
-          aria-label="Contact Radhe Cranes Dispatch"
+          aria-label="Contact Charanjit Transport Company Dispatch"
           className="w-14 h-14 bg-emerald-500 hover:bg-emerald-400 text-white rounded-full flex items-center justify-center shadow-2xl transition-all transform hover:scale-110 relative z-10 border-2 border-white/20"
         >
           {open ? <X className="w-6 h-6" /> : <MessageSquare className="w-7 h-7 fill-current" />}

@@ -6,12 +6,12 @@ export default function SafetySection() {
     {
       icon: ShieldCheck,
       title: '100% Zero-Accident Safety Record',
-      description: 'Our top priority is zero harm to personnel and property. All lifts follow rigorous international LOLER & Indian Factories Act safety standards in Nagpur.',
+      description: 'Our top priority is zero harm to personnel and property. All lifts follow rigorous international LOLER & Indian Factories Act safety standards in Delhi.',
     },
     {
       icon: FileCheck2,
       title: 'Third-Party Inspection (TPI) Certified',
-      description: 'Every crane in the Radhe Cranes fleet carries up-to-date Form-9 & TPI Load Test Certificates issued by certified competent authorities.',
+      description: 'Every crane in the Charanjit Transport Company fleet carries up-to-date Form-9 & TPI Load Test Certificates issued by certified competent authorities.',
     },
     {
       icon: UserCheck,
@@ -39,15 +39,15 @@ export default function SafetySection() {
             <div className="lg:col-span-8 space-y-6">
               <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#FFB800]/10 border border-[#FFB800]/30 text-xs font-bold text-[#FFB800] uppercase tracking-wider">
                 <Award className="w-4 h-4" />
-                <span>Radhe Cranes Zero Compromise Policy</span>
+                <span>Charanjit Transport Company Zero Compromise Policy</span>
               </div>
 
               <h2 className="text-4xl sm:text-5xl font-extrabold text-white uppercase font-['Teko'] tracking-tight">
-                SAFETY FIRST. <span className="text-[#FFB800]">EVERY LIFT IN NAGPUR.</span>
+                SAFETY FIRST. <span className="text-[#FFB800]">EVERY LIFT IN DELHI.</span>
               </h2>
 
               <p className="text-gray-300 text-sm sm:text-base leading-relaxed font-light">
-                At <strong className="text-[#FFB800]">Radhe Cranes</strong>, safety is embedded in our engineering culture. We provide comprehensive lift plans, certified rigging gear, and continuous ground supervision to guarantee total site integrity.
+                At <strong className="text-[#FFB800]">Charanjit Transport Company</strong>, safety is embedded in our engineering culture. We provide comprehensive lift plans, certified rigging gear, and continuous ground supervision to guarantee total site integrity.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">

@@ -19,7 +19,7 @@ export default function EstimatorCalculator() {
     if (requiredCapacity <= 30) {
       crane = '25T Farana / 30T Mobile Hydraulic Crane';
       category = 'Light/Medium Industrial Duty';
-      description = 'Suitable for workshop machinery shifting, factory roof trusses, shed erection, and generator placement in Nagpur industrial areas.';
+      description = 'Suitable for workshop machinery shifting, factory roof trusses, shed erection, and generator placement in Delhi industrial areas.';
     } else if (requiredCapacity <= 65) {
       crane = '50T - 75T Telescopic Hydraulic Mobile Crane';
       category = 'Medium Heavy Duty';
@@ -44,15 +44,15 @@ export default function EstimatorCalculator() {
   const recommendation = calculateRecommendation();
 
   const handleWhatsAppQuote = () => {
-    const text = `Hi Radhe Cranes Nagpur, I calculated an estimate on your website:
+    const text = `Hi Charanjit Transport Company Delhi, I calculated an estimate on your website:
 - Job Type: ${jobType}
 - Estimated Load Weight: ${weight} Tons
 - Working Radius: ${radius} Meters
 - Lift Height: ${height} Meters
 - Recommended Crane: ${recommendation.crane}
-Please provide a formal quote and crane availability for Nagpur region.`;
+Please provide a formal quote and crane availability for Delhi region.`;
 
-    window.open(`https://wa.me/919619444055?text=${encodeURIComponent(text)}`, '_blank');
+    window.open(`https://wa.me/919811166942?text=${encodeURIComponent(text)}`, '_blank');
   };
 
   return (
@@ -73,7 +73,7 @@ Please provide a formal quote and crane availability for Nagpur region.`;
             CRANE TONNAGE & <span className="text-[#FFB800]">LOAD CALCULATOR</span>
           </h2>
           <p className="text-gray-400 text-sm sm:text-base leading-relaxed">
-            Specify your lift weight, distance radius, and elevation height below to get instant recommended crane tonnage for your site in Nagpur.
+            Specify your lift weight, distance radius, and elevation height below to get instant recommended crane tonnage for your site in Delhi.
           </p>
         </div>
 
@@ -86,7 +86,7 @@ Please provide a formal quote and crane availability for Nagpur region.`;
             <div className="flex items-center justify-between border-b border-gray-800 pb-4">
               <div className="flex items-center gap-2 font-bold text-white uppercase text-sm">
                 <HardHat className="w-5 h-5 text-[#FFB800]" />
-                <span>Nagpur Site Parameters</span>
+                <span>Delhi Site Parameters</span>
               </div>
               <span className="text-xs text-gray-300 bg-[#121418] px-3 py-1 rounded-full border border-gray-800 font-semibold">
                 1.35x Leverage Factor
@@ -188,7 +188,7 @@ Please provide a formal quote and crane availability for Nagpur region.`;
             <div className="space-y-1">
               <span className="text-xs font-bold uppercase text-[#FFB800] tracking-wider flex items-center gap-1.5">
                 <Zap className="w-4 h-4 fill-current" />
-                <span>Recommended Radhe Crane</span>
+                <span>Recommended Charanjit Transport Company</span>
               </span>
               <h3 className="text-3xl sm:text-4xl font-extrabold text-white uppercase font-['Teko'] leading-none pt-1">
                 {recommendation.crane}
@@ -222,7 +222,7 @@ Please provide a formal quote and crane availability for Nagpur region.`;
             <div className="flex items-start gap-2.5 text-[11px] text-gray-400 bg-amber-950/20 p-3.5 rounded-xl border border-amber-900/40">
               <ShieldAlert className="w-4 h-4 text-[#FFB800] shrink-0 mt-0.5" />
               <span>
-                Site engineers at Radhe Cranes conduct ground pressure and rigging safety checks prior to mobilization.
+                Site engineers at Charanjit Transport Company conduct ground pressure and rigging safety checks prior to mobilization.
               </span>
             </div>
 

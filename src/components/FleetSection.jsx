@@ -29,7 +29,7 @@ export default function FleetSection() {
         counterweight: '160 Tons Modular',
         safety: 'Advanced Computerized SLI & Anemometer',
       },
-      description: 'The ultimate heavy lift machine for power plant boilers, refinery columns, cement plant kilns, and massive bridge girder launches in Nagpur region.',
+      description: 'The ultimate heavy lift machine for power plant boilers, refinery columns, cement plant kilns, and massive bridge girder launches in Delhi region.',
     },
     {
       id: 2,
@@ -56,7 +56,7 @@ export default function FleetSection() {
       boomLength: '52 Meters Telescopic',
       radius: 'Up to 44 Meters',
       image: '/images/hero_crane.png',
-      tag: 'Most Popular Nagpur Fleet',
+      tag: 'Most Popular Delhi Fleet',
       specs: {
         engine: 'Heavy Duty Diesel Engine',
         drive: '8x6 Off-Road Chassis',
@@ -131,7 +131,7 @@ export default function FleetSection() {
         deck: 'Low Bed & Semi Low Bed Options',
         safety: 'Hydraulic Leveling System',
       },
-      description: 'Heavy transport logistics for oversized industrial machinery, transformers, boilers, and crane counterweight movement across Maharashtra.',
+      description: 'Heavy transport logistics for oversized industrial machinery, transformers, boilers, and crane counterweight movement across Delhi.',
     },
     {
       id: 8,
@@ -157,8 +157,8 @@ export default function FleetSection() {
     : fleetData.filter(item => item.category === activeCategory);
 
   const handleWhatsAppInquiry = (craneName) => {
-    const text = `Hi Radhe Cranes Nagpur, I am interested in renting: ${craneName}. Please provide availability and rate quote for Nagpur region.`;
-    window.open(`https://wa.me/919619444055?text=${encodeURIComponent(text)}`, '_blank');
+    const text = `Hi Charanjit Transport Company Delhi, I am interested in renting: ${craneName}. Please provide availability and rate quote for Delhi region.`;
+    window.open(`https://wa.me/919811166942?text=${encodeURIComponent(text)}`, '_blank');
   };
 
   return (
@@ -172,7 +172,7 @@ export default function FleetSection() {
             <span>Heavy Machinery & Equipment</span>
           </div>
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white uppercase font-['Teko'] tracking-tight">
-            RADHE CRANES <span className="text-[#FFB800]">RENTAL FLEET</span>
+            CHARANJIT TRANSPORT COMPANY <span className="text-[#FFB800]">RENTAL FLEET</span>
           </h2>
           <p className="text-gray-400 text-sm sm:text-base leading-relaxed">
             Our modern fleet of hydraulic telescopic cranes, heavy lattice crawler cranes, and transport trailers undergo rigorous Third-Party Inspection (TPI) for maximum safety and reliability.
@@ -287,7 +287,7 @@ export default function FleetSection() {
 
               <div className="space-y-1">
                 <span className="text-xs font-bold text-[#FFB800] uppercase tracking-wider">
-                  Radhe Cranes Fleet Specs
+                  Charanjit Transport Company Fleet Specs
                 </span>
                 <h3 className="text-3xl font-extrabold text-white uppercase font-['Teko']">
                   {selectedCrane.name}
@@ -326,21 +326,21 @@ export default function FleetSection() {
               {/* Modal Buttons */}
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-2">
                 <a
-                  href="tel:+91932110139"
+                  href="tel:+919811166942"
                   className="bg-[#121418] hover:bg-[#252A36] text-[#FFB800] border border-[#FFB800]/40 font-bold py-3 rounded-xl text-xs uppercase flex items-center justify-center gap-1.5"
                 >
                   <Phone className="w-3.5 h-3.5" />
                   Call 93211 0139
                 </a>
                 <a
-                  href="tel:+919619444055"
+                  href="tel:+919811166942"
                   className="bg-[#FFB800] hover:bg-[#E5A600] text-black font-extrabold py-3 rounded-xl text-xs uppercase flex items-center justify-center gap-1.5 shadow-md"
                 >
                   <Phone className="w-3.5 h-3.5 fill-current" />
                   Call 96194 44055
                 </a>
                 <a
-                  href="tel:+919920086069"
+                  href="tel:+919953405537"
                   className="bg-[#121418] hover:bg-[#252A36] text-white border border-gray-700 font-bold py-3 rounded-xl text-xs uppercase flex items-center justify-center gap-1.5"
                 >
                   <Phone className="w-3.5 h-3.5 text-[#FFB800]" />

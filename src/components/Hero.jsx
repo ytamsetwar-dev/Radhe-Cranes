@@ -4,7 +4,7 @@ import { ShieldCheck, Truck, ArrowRight, Phone, Calculator, CheckCircle2, Award,
 export default function Hero() {
   const stats = [
     { label: 'Max Heavy Lift Tonnage', value: '500T+', unit: 'Tons Capacity' },
-    { label: 'Nagpur & MH Experience', value: '18+', unit: 'Years Industry Proven' },
+    { label: 'Delhi & MH Experience', value: '18+', unit: 'Years Industry Proven' },
     { label: 'Erection Projects Completed', value: '750+', unit: 'Sites Delivered' },
     { label: 'Safety Compliance Track', value: '100%', unit: 'Zero Incident Record' },
   ];
@@ -16,7 +16,7 @@ export default function Hero() {
       <div className="absolute inset-0 z-0">
         <img
           src="/images/hero_crane.png"
-          alt="Radhe Cranes Heavy Lifting and Erection Services Nagpur"
+          alt="Charanjit Transport Company Heavy Lifting and Erection Services Delhi"
           className="w-full h-full object-cover object-center scale-105 filter brightness-65 contrast-125 transform transition-transform duration-1000"
           onError={(e) => {
             e.target.style.display = 'none';
@@ -40,11 +40,11 @@ export default function Hero() {
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#1A1D24]/90 border border-[#FFB800]/50 text-xs sm:text-sm text-gray-200 backdrop-blur-md shadow-xl">
               <span className="w-2.5 h-2.5 rounded-full bg-[#FFB800] animate-ping"></span>
               <ShieldCheck className="w-4 h-4 text-[#FFB800]" />
-              <span className="font-bold text-white uppercase tracking-wider">RADHE CRANES NAGPUR</span>
+              <span className="font-bold text-white uppercase tracking-wider">CHARANJIT TRANSPORT COMPANY DELHI</span>
               <span className="text-gray-500">|</span>
               <span className="text-[#FFB800] font-semibold flex items-center gap-1">
                 <MapPin className="w-3.5 h-3.5 inline" />
-                Nagpur, MIDC Butibori & Hingna
+                Delhi, Delhi
               </span>
             </div>
 
@@ -55,10 +55,10 @@ export default function Hero() {
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FFB800] via-[#FFD054] to-amber-500">
                   STRUCTURAL ERECTION
                 </span> <br />
-                IN NAGPUR.
+                IN DELHI.
               </h1>
               <p className="text-base sm:text-xl text-gray-300 max-w-2xl font-normal leading-relaxed pt-2">
-                <strong className="text-[#FFB800]">Radhe Cranes</strong> provides heavy hydraulic telescopic cranes (10T to 250T+), lattice boom crawler cranes (50T to 500T), and certified rigger crews for factory erection, power plants, refineries, and infrastructure projects across Nagpur and Central India.
+                <strong className="text-[#FFB800]">Charanjit Transport Company</strong> provides heavy hydraulic telescopic cranes (10T to 250T+), lattice boom crawler cranes (50T to 500T), and certified rigger crews for factory erection, power plants, refineries, and infrastructure projects across Delhi and Central India.
               </p>
             </div>
 
@@ -70,7 +70,7 @@ export default function Hero() {
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-[#FFB800] shrink-0" />
-                <span>24/7 Rapid Emergency Dispatch in Nagpur</span>
+                <span>24/7 Rapid Emergency Dispatch in Delhi</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-[#FFB800] shrink-0" />
@@ -89,7 +89,7 @@ export default function Hero() {
                 className="flex items-center gap-2 bg-[#FFB800] hover:bg-[#E5A600] text-black font-extrabold px-7 py-4 rounded-xl text-sm uppercase tracking-wider transition-all transform hover:-translate-y-1 shadow-xl shadow-[#FFB800]/25 group"
               >
                 <Truck className="w-5 h-5 fill-current" />
-                <span>EXPLORE RADHE FLEET</span>
+                <span>EXPLORE CHARANJIT FLEET</span>
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </a>
 
@@ -106,25 +106,25 @@ export default function Hero() {
             <div className="pt-4 p-4 rounded-2xl bg-[#1A1D24]/80 border border-gray-800/80 max-w-2xl space-y-2 backdrop-blur-md">
               <div className="text-xs font-bold text-gray-300 uppercase tracking-wider flex items-center justify-between">
                 <span>Direct Contact Hotlines (Click to Call):</span>
-                <span className="text-[#FFB800] font-semibold text-[11px]">Nagpur Hub 24/7</span>
+                <span className="text-[#FFB800] font-semibold text-[11px]">Delhi Hub 24/7</span>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
                 <a 
-                  href="tel:+91932110139" 
+                  href="tel:+919811166942" 
                   className="flex items-center justify-center gap-1.5 bg-[#121418] hover:bg-[#252A36] border border-[#FFB800]/40 text-[#FFB800] p-2.5 rounded-xl font-bold transition-all"
                 >
                   <Phone className="w-3.5 h-3.5 fill-current" />
                   <span>93211 0139</span>
                 </a>
                 <a 
-                  href="tel:+919619444055" 
+                  href="tel:+919811166942" 
                   className="flex items-center justify-center gap-1.5 bg-[#FFB800] hover:bg-[#E5A600] text-black p-2.5 rounded-xl font-extrabold transition-all shadow-md"
                 >
                   <Phone className="w-3.5 h-3.5 fill-current" />
                   <span>96194 44055</span>
                 </a>
                 <a 
-                  href="tel:+919920086069" 
+                  href="tel:+919953405537" 
                   className="flex items-center justify-center gap-1.5 bg-[#121418] hover:bg-[#252A36] border border-gray-700 text-white p-2.5 rounded-xl font-bold transition-all"
                 >
                   <Phone className="w-3.5 h-3.5 text-[#FFB800]" />
@@ -144,15 +144,15 @@ export default function Hero() {
               <div className="space-y-1">
                 <div className="flex items-center gap-2 text-[#FFB800] text-xs font-bold uppercase tracking-wider">
                   <Award className="w-4 h-4" />
-                  <span>Nagpur Heavy Lifting Leader</span>
+                  <span>Delhi Heavy Lifting Leader</span>
                 </div>
                 <h3 className="text-2xl font-black text-white uppercase font-['Teko']">
-                  RADHE CRANES DISPATCH
+                  CHARANJIT TRANSPORT COMPANY DISPATCH
                 </h3>
               </div>
 
               <p className="text-xs text-gray-300 leading-relaxed">
-                Specialized in heavy plant erection, high-altitude structural lifts, transformer placement, and girder launching across Nagpur industrial zones.
+                Specialized in heavy plant erection, high-altitude structural lifts, transformer placement, and girder launching across Delhi industrial zones.
               </p>
 
               <div className="space-y-3 pt-2">
@@ -166,12 +166,12 @@ export default function Hero() {
                 </div>
                 <div className="p-3 rounded-xl bg-[#121418] border border-gray-800 flex items-center justify-between text-xs">
                   <span className="text-gray-400">Primary Hub:</span>
-                  <span className="text-white font-bold">Nagpur & MIDC Butibori</span>
+                  <span className="text-white font-bold">Delhi & MIDC Butibori</span>
                 </div>
               </div>
 
               <a
-                href="https://wa.me/919619444055?text=Hi%20Radhe%20Cranes%20Nagpur,%20I%20need%20a%20crane%20rental%20and%20heavy%20erection%20quote."
+                href="https://wa.me/919811166942?text=Hi%20Charanjit%20Cranes%20Delhi,%20I%20need%20a%20crane%20rental%20and%20heavy%20erection%20quote."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 rounded-xl text-xs uppercase tracking-wider transition-colors shadow-lg"

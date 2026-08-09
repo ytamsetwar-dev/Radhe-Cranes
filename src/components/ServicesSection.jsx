@@ -6,8 +6,8 @@ export default function ServicesSection() {
     {
       icon: Layers,
       title: 'Heavy Crane Rental Services',
-      description: 'Short-term and long-term rental of 10T to 500T+ hydraulic telescopic mobile cranes and lattice boom crawler cranes with certified operators in Nagpur.',
-      bullets: ['Flexible Daily, Weekly & Monthly Rates', '1-Hour Rapid Mobilization in Nagpur & MIDC', 'TPI Certified Machinery & Riggers'],
+      description: 'Short-term and long-term rental of 10T to 500T+ hydraulic telescopic mobile cranes and lattice boom crawler cranes with certified operators in Delhi.',
+      bullets: ['Flexible Daily, Weekly & Monthly Rates', '1-Hour Rapid Mobilization in Delhi & MIDC', 'TPI Certified Machinery & Riggers'],
     },
     {
       icon: Anchor,
@@ -18,7 +18,7 @@ export default function ServicesSection() {
     {
       icon: Cpu,
       title: 'Factory Machinery Relocation & Shift',
-      description: 'Specialized indoor and outdoor placement of heavy CNC machines, press units, industrial boilers, and heavy plant equipment in MIDC Butibori & Hingna.',
+      description: 'Specialized indoor and outdoor placement of heavy CNC machines, press units, industrial boilers, and heavy plant equipment in Delhi.',
       bullets: ['Heavy Duty Jacking & Skidding Systems', 'Sub-Millimeter Precision Positioning', 'Confined Space Engineering'],
     },
     {
@@ -30,7 +30,7 @@ export default function ServicesSection() {
     {
       icon: Wrench,
       title: 'Bridge & Highway Girder Launching',
-      description: 'Heavy highway overpass girder placement, flyover section erections, and elevated Nagpur metro rail beam positionings.',
+      description: 'Heavy highway overpass girder placement, flyover section erections, and elevated Delhi metro rail beam positionings.',
       bullets: ['Nighttime Operations Capability', 'Traffic Diversion & Site Logistics', 'Multi-Crane Tandem Coordination'],
     },
     {
@@ -49,13 +49,13 @@ export default function ServicesSection() {
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1A1D24] border border-[#FFB800]/40 text-xs font-bold text-[#FFB800] uppercase tracking-wider">
             <Wrench className="w-4 h-4" />
-            <span>Radhe Cranes Core Capabilities</span>
+            <span>Charanjit Transport Company Core Capabilities</span>
           </div>
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white uppercase font-['Teko'] tracking-tight">
             OUR CORE <span className="text-[#FFB800]">SPECIALIZATIONS</span>
           </h2>
           <p className="text-gray-400 text-sm sm:text-base leading-relaxed">
-            Delivering safe, efficient, and heavy engineering lifting solutions for industrial projects across Nagpur, MIDC Butibori, Hingna, and Maharashtra.
+            Delivering safe, efficient, and heavy engineering lifting solutions for industrial projects across Delhi.
           </p>
         </div>
 
@@ -106,7 +106,7 @@ export default function ServicesSection() {
                     href="#contact"
                     className="inline-flex items-center gap-1.5 text-xs font-bold text-[#FFB800] hover:text-white uppercase tracking-wider transition-colors"
                   >
-                    <span>Inquire For Nagpur Site</span>
+                    <span>Inquire For Delhi Site</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </a>
                 </div>

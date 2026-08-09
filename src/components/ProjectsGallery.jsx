@@ -17,7 +17,7 @@ export default function ProjectsGallery() {
       id: 1,
       title: 'Heavy Structural Steel Factory Frame Erection',
       category: 'steel',
-      location: 'MIDC Butibori Industrial Zone, Nagpur',
+      location: 'MIDC Butibori Industrial Zone, Delhi',
       date: 'Completed Project',
       craneUsed: '100T Hydraulic Mobile Crane',
       tonnage: '45 Ton Truss Lifts',
@@ -28,7 +28,7 @@ export default function ProjectsGallery() {
       id: 2,
       title: 'Chemical Plant Column Vessel Placement',
       category: 'refinery',
-      location: 'Hingna Industrial Belt, Nagpur',
+      location: 'Hingna Industrial Belt, Delhi',
       date: 'Completed Project',
       craneUsed: '250T All-Terrain Hydraulic Crane',
       tonnage: '85 Ton Vertical Vessel Lift',
@@ -39,7 +39,7 @@ export default function ProjectsGallery() {
       id: 3,
       title: 'Cement Plant Heavy Kiln & Boiler Assembly',
       category: 'refinery',
-      location: 'Chandrapur Road Corridor, Nagpur Region',
+      location: 'Chandrapur Road Corridor, Delhi Region',
       date: 'Completed Project',
       craneUsed: '500T Heavy Crawler Crane',
       tonnage: '180 Ton Shell Section Lift',
@@ -48,9 +48,9 @@ export default function ProjectsGallery() {
     },
     {
       id: 4,
-      title: 'Nagpur Highway Flyover Concrete Girder Launching',
+      title: 'Delhi Highway Flyover Concrete Girder Launching',
       category: 'infra',
-      location: 'Wardha Road Flyover Corridor, Nagpur',
+      location: 'Wardha Road Flyover Corridor, Delhi',
       date: 'Completed Project',
       craneUsed: 'Dual 100T Hydraulic Cranes',
       tonnage: '70 Ton Precast Beams',
@@ -61,7 +61,7 @@ export default function ProjectsGallery() {
       id: 5,
       title: 'Heavy Power Transformer & Substation Installation',
       category: 'refinery',
-      location: 'Koradi Thermal Power Substation, Nagpur',
+      location: 'Koradi Thermal Power Substation, Delhi',
       date: 'Completed Project',
       craneUsed: '150T Crawler Crane + Heavy Hydraulic Jacks',
       tonnage: '110 Ton Transformer Unit',
@@ -72,7 +72,7 @@ export default function ProjectsGallery() {
       id: 6,
       title: 'Steel Pipe Rack & Boiler House Structure Erection',
       category: 'steel',
-      location: 'Kalmeshwar MIDC Hub, Nagpur',
+      location: 'Kalmeshwar MIDC Hub, Delhi',
       date: 'Completed Project',
       craneUsed: '50T Hydraulic Crane + 25T Farana',
       tonnage: '25 Ton Overhead Sections',
@@ -93,13 +93,13 @@ export default function ProjectsGallery() {
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1A1D24] border border-[#FFB800]/40 text-xs font-bold text-[#FFB800] uppercase tracking-wider">
             <Camera className="w-4 h-4" />
-            <span>Radhe Cranes Track Record</span>
+            <span>Charanjit Transport Company Track Record</span>
           </div>
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white uppercase font-['Teko'] tracking-tight">
-            FEATURED <span className="text-[#FFB800]">NAGPUR ERECTION PROJECTS</span>
+            FEATURED <span className="text-[#FFB800]">DELHI ERECTION PROJECTS</span>
           </h2>
           <p className="text-gray-400 text-sm sm:text-base leading-relaxed">
-            Explore recent heavy lifting and structural steel erection milestones completed by Radhe Cranes across Nagpur, MIDC Butibori, Hingna, and Maharashtra.
+            Explore recent heavy lifting and structural steel erection milestones completed by Charanjit Transport Company across Delhi.
           </p>
         </div>
 
@@ -198,7 +198,7 @@ export default function ProjectsGallery() {
               <div className="space-y-1">
                 <span className="text-xs font-bold text-[#FFB800] uppercase tracking-wider flex items-center gap-1.5">
                   <ShieldCheck className="w-4 h-4" />
-                  <span>Radhe Cranes Case Study</span>
+                  <span>Charanjit Transport Company Case Study</span>
                 </span>
                 <h3 className="text-3xl font-extrabold text-white uppercase font-['Teko']">
                   {activeLightbox.title}

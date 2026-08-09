@@ -21,36 +21,36 @@ export default function Footer() {
                 <Truck className="w-6 h-6 stroke-[2.5]" />
               </div>
               <span className="text-2xl font-black tracking-tight text-white uppercase font-['Teko']">
-                RADHE <span className="text-[#FFB800]">CRANES</span>
+                CHARANJIT <span className="text-[#FFB800]">CRANES</span>
               </span>
             </div>
 
             <p className="text-gray-400 text-xs leading-relaxed max-w-sm">
-              Radhe Cranes is a premier provider of heavy hydraulic crane rentals, lattice crawler cranes, structural steel erection, and heavy industrial machinery shifting based in Nagpur, Maharashtra.
+              Charanjit Transport Company is a premier provider of heavy hydraulic crane rentals, lattice crawler cranes, structural steel erection, and heavy industrial machinery shifting based in Delhi.
             </p>
 
             {/* 3 Contact Numbers */}
             <div className="space-y-2 pt-2">
               <div className="text-[11px] font-bold text-gray-300 uppercase tracking-wider">
-                Nagpur Dispatch Numbers:
+                Delhi Dispatch Numbers:
               </div>
               <div className="flex flex-wrap gap-3 text-xs">
                 <a
-                  href="tel:+91932110139"
+                  href="tel:+919811166942"
                   className="flex items-center gap-1.5 font-bold text-[#FFB800] hover:underline bg-[#121418] px-3 py-1.5 rounded-lg border border-gray-800"
                 >
                   <Phone className="w-3.5 h-3.5 fill-current" />
                   <span>93211 0139</span>
                 </a>
                 <a
-                  href="tel:+919619444055"
+                  href="tel:+919811166942"
                   className="flex items-center gap-1.5 font-extrabold text-white hover:text-[#FFB800] bg-[#121418] px-3 py-1.5 rounded-lg border border-gray-800"
                 >
                   <Phone className="w-3.5 h-3.5 fill-current text-[#FFB800]" />
                   <span>96194 44055</span>
                 </a>
                 <a
-                  href="tel:+919920086069"
+                  href="tel:+919953405537"
                   className="flex items-center gap-1.5 font-bold text-gray-300 hover:text-[#FFB800] bg-[#121418] px-3 py-1.5 rounded-lg border border-gray-800"
                 >
                   <Phone className="w-3.5 h-3.5 text-[#FFB800]" />
@@ -70,10 +70,10 @@ export default function Footer() {
                 <a href="#home" className="hover:text-[#FFB800] transition-colors">Home & Overview</a>
               </li>
               <li>
-                <a href="#fleet" className="hover:text-[#FFB800] transition-colors">Radhe Crane Fleet (10T - 500T)</a>
+                <a href="#fleet" className="hover:text-[#FFB800] transition-colors">Charanjit Transport Company Fleet (10T - 500T)</a>
               </li>
               <li>
-                <a href="#calculator" className="hover:text-[#FFB800] transition-colors">Nagpur Crane Tonnage Calculator</a>
+                <a href="#calculator" className="hover:text-[#FFB800] transition-colors">Delhi Crane Tonnage Calculator</a>
               </li>
               <li>
                 <a href="#services" className="hover:text-[#FFB800] transition-colors">Structural Steel Erection</a>
@@ -93,7 +93,7 @@ export default function Footer() {
           {/* Col 3: Service Areas */}
           <div className="lg:col-span-4 space-y-3">
             <h4 className="text-sm font-bold text-white uppercase tracking-wider font-['Teko'] text-base">
-              NAGPUR & MAHARASHTRA REGIONS
+              DELHI & Delhi REGIONS
             </h4>
             <p className="text-gray-400 text-xs leading-relaxed">
               We deploy cranes across major industrial zones and infrastructure corridors in Central India:
@@ -103,7 +103,7 @@ export default function Footer() {
               <span className="bg-[#121418] p-2 rounded-lg border border-gray-800">• Hingna Industrial Belt</span>
               <span className="bg-[#121418] p-2 rounded-lg border border-gray-800">• Kalmeshwar Zone</span>
               <span className="bg-[#121418] p-2 rounded-lg border border-gray-800">• Wardha & Bhandara</span>
-              <span className="bg-[#121418] p-2 rounded-lg border border-gray-800">• Nagpur Metro Corridor</span>
+              <span className="bg-[#121418] p-2 rounded-lg border border-gray-800">• Delhi Metro Corridor</span>
               <span className="bg-[#121418] p-2 rounded-lg border border-gray-800">• Central India Region</span>
             </div>
           </div>
@@ -113,7 +113,7 @@ export default function Footer() {
         {/* Bottom Disclaimer & Copyright */}
         <div className="mt-12 pt-8 border-t border-gray-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-gray-500">
           <div>
-            © {new Date().getFullYear()} <strong className="text-gray-300">Radhe Cranes Nagpur</strong>. All Rights Reserved. Heavy Lifting & Crane Rental Services.
+            © {new Date().getFullYear()} <strong className="text-gray-300">Charanjit Transport Company Delhi</strong>. All Rights Reserved. Heavy Lifting & Crane Rental Services.
           </div>
 
           <button
