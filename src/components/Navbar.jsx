@@ -53,21 +53,15 @@ export default function Navbar() {
               className="flex items-center gap-1 hover:text-[#FFB800] transition-colors font-bold text-white bg-[#1A1D24] px-2.5 py-0.5 rounded border border-gray-800"
             >
               <Phone className="w-3 h-3 text-[#FFB800]" />
-              <span>93211 0139</span>
+              <span>98111 66942</span>
             </a>
-            <a 
-              href="tel:+919811166942" 
-              className="flex items-center gap-1 hover:text-[#FFB800] transition-colors font-bold text-gray-200 bg-[#1A1D24] px-2.5 py-0.5 rounded border border-gray-800"
-            >
-              <Phone className="w-3 h-3 text-[#FFB800]" />
-              <span>96194 44055</span>
-            </a>
+            
             <a 
               href="tel:+919953405537" 
               className="flex items-center gap-1 hover:text-[#FFB800] transition-colors font-bold text-gray-200 bg-[#1A1D24] px-2.5 py-0.5 rounded border border-gray-800"
             >
               <Phone className="w-3 h-3 text-[#FFB800]" />
-              <span>99200 86069</span>
+              <span>99534 05537</span>
             </a>
           </div>
 
@@ -119,10 +113,10 @@ export default function Navbar() {
           <div className="hidden sm:flex items-center gap-2">
             <a
               href="tel:+919811166942"
-              className="flex items-center gap-2 bg-[#FFB800] hover:bg-[#E5A600] text-black font-black px-5 py-2.5 rounded-xl text-xs uppercase tracking-wider transition-all transform hover:-translate-y-0.5 shadow-lg shadow-[#FFB800]/25"
+              className="flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-black px-5 py-2.5 rounded-xl text-xs uppercase tracking-wider transition-all transform hover:-translate-y-0.5 shadow-lg shadow-emerald-500/25"
             >
               <Phone className="w-4 h-4 fill-current" />
-              <span>Call 96194 44055</span>
+              <span>Quick Quote</span>
             </a>
           </div>
 
@@ -160,21 +154,15 @@ export default function Navbar() {
                   className="flex items-center justify-center gap-2 bg-[#1A1D24] border border-[#FFB800]/40 text-[#FFB800] font-bold py-2.5 rounded-xl text-xs"
                 >
                   <Phone className="w-4 h-4" />
-                  Call +91 93211 0139
+                  Call +91 98111 66942
                 </a>
-                <a
-                  href="tel:+919811166942"
-                  className="flex items-center justify-center gap-2 bg-[#FFB800] text-black font-extrabold py-2.5 rounded-xl text-xs shadow-md"
-                >
-                  <Phone className="w-4 h-4 fill-current" />
-                  Call +91 96194 44055
-                </a>
+                
                 <a
                   href="tel:+919953405537"
                   className="flex items-center justify-center gap-2 bg-[#1A1D24] border border-gray-700 text-white font-bold py-2.5 rounded-xl text-xs"
                 >
                   <Phone className="w-4 h-4 text-[#FFB800]" />
-                  Call +91 99200 86069
+                  Call +91 99534 05537
                 </a>
               </div>
             </div>

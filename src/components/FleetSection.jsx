@@ -261,9 +261,9 @@ export default function FleetSection() {
 
                   <button
                     onClick={() => handleWhatsAppInquiry(crane.name)}
-                    className="bg-[#FFB800] hover:bg-[#E5A600] text-black font-extrabold py-2.5 px-3 rounded-xl text-xs uppercase tracking-wider transition-colors flex items-center justify-center gap-1 shadow-md"
+                    className="bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold py-2.5 px-3 rounded-xl text-xs uppercase tracking-wider transition-colors flex items-center justify-center gap-1 shadow-md"
                   >
-                    <span>Get Rate</span>
+                    <span>Rent Now</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </button>
                 </div>
@@ -324,27 +324,21 @@ export default function FleetSection() {
               </p>
 
               {/* Modal Buttons */}
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-2">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-2">
                 <a
                   href="tel:+919811166942"
                   className="bg-[#121418] hover:bg-[#252A36] text-[#FFB800] border border-[#FFB800]/40 font-bold py-3 rounded-xl text-xs uppercase flex items-center justify-center gap-1.5"
                 >
                   <Phone className="w-3.5 h-3.5" />
-                  Call 93211 0139
+                  Call 98111 66942
                 </a>
-                <a
-                  href="tel:+919811166942"
-                  className="bg-[#FFB800] hover:bg-[#E5A600] text-black font-extrabold py-3 rounded-xl text-xs uppercase flex items-center justify-center gap-1.5 shadow-md"
-                >
-                  <Phone className="w-3.5 h-3.5 fill-current" />
-                  Call 96194 44055
-                </a>
+                
                 <a
                   href="tel:+919953405537"
                   className="bg-[#121418] hover:bg-[#252A36] text-white border border-gray-700 font-bold py-3 rounded-xl text-xs uppercase flex items-center justify-center gap-1.5"
                 >
                   <Phone className="w-3.5 h-3.5 text-[#FFB800]" />
-                  Call 99200 86069
+                  Call 99534 05537
                 </a>
               </div>
 

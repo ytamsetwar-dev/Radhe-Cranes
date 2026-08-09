@@ -40,21 +40,21 @@ export default function Footer() {
                   className="flex items-center gap-1.5 font-bold text-[#FFB800] hover:underline bg-[#121418] px-3 py-1.5 rounded-lg border border-gray-800"
                 >
                   <Phone className="w-3.5 h-3.5 fill-current" />
-                  <span>93211 0139</span>
+                  <span>98111 66942</span>
                 </a>
                 <a
                   href="tel:+919811166942"
                   className="flex items-center gap-1.5 font-extrabold text-white hover:text-[#FFB800] bg-[#121418] px-3 py-1.5 rounded-lg border border-gray-800"
                 >
                   <Phone className="w-3.5 h-3.5 fill-current text-[#FFB800]" />
-                  <span>96194 44055</span>
+                  <span>98111 66942</span>
                 </a>
                 <a
                   href="tel:+919953405537"
                   className="flex items-center gap-1.5 font-bold text-gray-300 hover:text-[#FFB800] bg-[#121418] px-3 py-1.5 rounded-lg border border-gray-800"
                 >
                   <Phone className="w-3.5 h-3.5 text-[#FFB800]" />
-                  <span>99200 86069</span>
+                  <span>99534 05537</span>
                 </a>
               </div>
             </div>

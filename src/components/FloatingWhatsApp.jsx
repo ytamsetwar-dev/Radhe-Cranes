@@ -5,9 +5,9 @@ export default function FloatingWhatsApp() {
   const [open, setOpen] = useState(false);
 
   const phoneNumbers = [
-    { number: '9811166942', display: '+91 93211 0139', label: 'Dispatch Line 1' },
-    { number: '9811166942', display: '+91 96194 44055', label: 'Line 2 (WhatsApp)' },
-    { number: '9953405537', display: '+91 99200 86069', label: 'Dispatch Line 3' },
+    { number: '9811166942', display: '+91 98111 66942', label: 'Dispatch Line 1' },
+    { number: '9811166942', display: '+91 98111 66942', label: 'Line 2 (WhatsApp)' },
+    { number: '9953405537', display: '+91 99534 05537', label: 'Dispatch Line 3' },
   ];
 
   return (

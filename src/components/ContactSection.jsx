@@ -86,7 +86,7 @@ export default function ContactSection() {
                       className="flex items-center gap-2 text-xl font-extrabold text-[#FFB800] hover:underline mt-0.5"
                     >
                       <Phone className="w-4 h-4 fill-current" />
-                      <span>+91 93211 0139</span>
+                      <span>+91 98111 66942</span>
                     </a>
                   </div>
                   <button
@@ -109,7 +109,7 @@ export default function ContactSection() {
                       className="flex items-center gap-2 text-xl font-extrabold text-white hover:text-[#FFB800] transition-colors mt-0.5"
                     >
                       <Phone className="w-4 h-4 fill-current text-[#FFB800]" />
-                      <span>+91 96194 44055</span>
+                      <span>+91 98111 66942</span>
                     </a>
                   </div>
                   <button
@@ -132,7 +132,7 @@ export default function ContactSection() {
                       className="flex items-center gap-2 text-xl font-extrabold text-gray-200 hover:text-[#FFB800] transition-colors mt-0.5"
                     >
                       <Phone className="w-4 h-4 text-[#FFB800]" />
-                      <span>+91 99200 86069</span>
+                      <span>+91 99534 05537</span>
                     </a>
                   </div>
                   <button
@@ -173,7 +173,7 @@ export default function ContactSection() {
                 className="w-full flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold py-4 rounded-xl text-xs uppercase tracking-wider transition-all shadow-lg shadow-emerald-950/50"
               >
                 <MessageSquare className="w-5 h-5" />
-                <span>CHAT ON WHATSAPP (+91 96194 44055)</span>
+                <span>CHAT ON WHATSAPP (+91 98111 66942)</span>
               </a>
 
             </div>

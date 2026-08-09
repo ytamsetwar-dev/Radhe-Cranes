@@ -51,11 +51,11 @@ export default function Hero() {
             {/* Main Headline */}
             <div className="space-y-2">
               <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight uppercase font-['Teko'] leading-[0.95]">
-                HEAVY CRANE RENTALS & <br />
+                Delhi's Trusted <br />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FFB800] via-[#FFD054] to-amber-500">
-                  STRUCTURAL ERECTION
+                  Heavy Lifting & Crane
                 </span> <br />
-                IN DELHI.
+                Rental Partners.
               </h1>
               <p className="text-base sm:text-xl text-gray-300 max-w-2xl font-normal leading-relaxed pt-2">
                 <strong className="text-[#FFB800]">Charanjit Transport Company</strong> provides heavy hydraulic telescopic cranes (10T to 250T+), lattice boom crawler cranes (50T to 500T), and certified rigger crews for factory erection, power plants, refineries, and infrastructure projects across Delhi and Central India.
@@ -89,7 +89,7 @@ export default function Hero() {
                 className="flex items-center gap-2 bg-[#FFB800] hover:bg-[#E5A600] text-black font-extrabold px-7 py-4 rounded-xl text-sm uppercase tracking-wider transition-all transform hover:-translate-y-1 shadow-xl shadow-[#FFB800]/25 group"
               >
                 <Truck className="w-5 h-5 fill-current" />
-                <span>EXPLORE CHARANJIT FLEET</span>
+                <span>EXPLORE FLEET</span>
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </a>
 
@@ -98,7 +98,7 @@ export default function Hero() {
                 className="flex items-center gap-2 bg-[#1A1D24] hover:bg-[#252A36] text-white border border-gray-700 hover:border-[#FFB800] font-bold px-7 py-4 rounded-xl text-sm uppercase tracking-wider transition-all transform hover:-translate-y-1 backdrop-blur-md shadow-lg"
               >
                 <Calculator className="w-5 h-5 text-[#FFB800]" />
-                <span>CALCULATE LOAD QUOTE</span>
+                <span>GET INSTANT QUOTE</span>
               </a>
             </div>
 
@@ -108,27 +108,21 @@ export default function Hero() {
                 <span>Direct Contact Hotlines (Click to Call):</span>
                 <span className="text-[#FFB800] font-semibold text-[11px]">Delhi Hub 24/7</span>
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
                 <a 
                   href="tel:+919811166942" 
                   className="flex items-center justify-center gap-1.5 bg-[#121418] hover:bg-[#252A36] border border-[#FFB800]/40 text-[#FFB800] p-2.5 rounded-xl font-bold transition-all"
                 >
                   <Phone className="w-3.5 h-3.5 fill-current" />
-                  <span>93211 0139</span>
+                  <span>98111 66942</span>
                 </a>
-                <a 
-                  href="tel:+919811166942" 
-                  className="flex items-center justify-center gap-1.5 bg-[#FFB800] hover:bg-[#E5A600] text-black p-2.5 rounded-xl font-extrabold transition-all shadow-md"
-                >
-                  <Phone className="w-3.5 h-3.5 fill-current" />
-                  <span>96194 44055</span>
-                </a>
+                
                 <a 
                   href="tel:+919953405537" 
                   className="flex items-center justify-center gap-1.5 bg-[#121418] hover:bg-[#252A36] border border-gray-700 text-white p-2.5 rounded-xl font-bold transition-all"
                 >
                   <Phone className="w-3.5 h-3.5 text-[#FFB800]" />
-                  <span>99200 86069</span>
+                  <span>99534 05537</span>
                 </a>
               </div>
             </div>
